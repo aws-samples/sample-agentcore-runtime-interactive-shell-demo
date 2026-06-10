@@ -1,0 +1,17 @@
+{
+  "targets": {
+    "default": {
+      "resources": {
+        "runtimes": {
+          "AcShellDemo": {
+            "runtimeId": "AcShellDemo_AcShellDemo-M21BscDotd",
+            "runtimeArn": "arn:aws:bedrock-agentcore:us-west-2:585306731051:runtime/AcShellDemo_AcShellDemo-M21BscDotd",
+            "roleArn": "arn:aws:iam::585306731051:role/AgentCore-AcShellDemo-def-ApplicationAgentAcShellDe-Wvie3j9eMj3i"
+          }
+        },
+        "stackName": "AgentCore-AcShellDemo-default",
+        "deployHash": "8107542576e35476"
+      }
+    }
+  }
+}

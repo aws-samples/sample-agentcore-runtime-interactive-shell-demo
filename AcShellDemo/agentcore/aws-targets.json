@@ -1,0 +1,8 @@
+[
+  {
+    "name": "default",
+    "description": "us-west-2 deployment target for AgentCore Runtime shell demos",
+    "account": "585306731051",
+    "region": "us-west-2"
+  }
+]
